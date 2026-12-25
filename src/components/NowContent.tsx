@@ -8,12 +8,12 @@ const items = [
   {
     emoji: "🎓",
     heading: "Graduated",
-    body: "Completed my B.Sc. in Computer Science at Tel-Hai University, Kiryat Shmona (CS Excellence Program, top 5%, GPA 85) in November 2026.",
+    body: "Completed my B.Sc. in Computer Science at Tel-Hai University, Kiryat Shmona (CS Excellence Program, top 5%, GPA 84.7) in November 2026.",
   },
   {
     emoji: "🏢",
     heading: "Working",
-    body: "Employed at Wix — one of Israel's flagship tech companies — building operational reliability and staying embedded in a world-class engineering culture.",
+    body: "Campus Security Team Member at Wix: access control, monitoring and incident response.",
   },
   {
     emoji: "🤖",
@@ -60,7 +60,7 @@ export default function NowContent() {
         <div className="w-12 h-1 bg-indigo-500 rounded mb-4" />
         <p className="text-sm text-gray-500 dark:text-gray-400 mb-12">
           {he ? nowHe.intro : "A snapshot of what I'm focused on right now."}{" "}
-          <span className="font-mono">{he ? nowHe.updated : "Updated: November 2026"}</span>
+          <span className="font-mono">{he ? nowHe.updated : "Updated: December 2026"}</span>
         </p>
 
         <div className="space-y-8">

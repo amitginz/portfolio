@@ -10,7 +10,7 @@ const timeline = [
     title: "B.Sc. Computer Science",
     org: "Tel-Hai University, Kiryat Shmona",
     description:
-      "CS Excellence Program (top 5%), GPA 85. Advanced Python (98), Advanced C++ in Linux (97), Full-Stack Software Project (98), Advanced Software Development (96), Operating Systems, Networks, Algorithms, Databases.",
+      "CS Excellence Program (top 5%), GPA 84.7. Advanced Python (98), Advanced C++ in Linux (97), Full-Stack Software Project (98), Advanced Software Development (96), Operating Systems, Networks, Algorithms, Databases.",
     type: "education",
   },
   {
@@ -18,7 +18,7 @@ const timeline = [
     title: "Security Guard",
     org: "Wix",
     description:
-      "Active internal employee at Wix, demonstrating high reliability and commitment within one of Israel's leading tech companies.",
+      "Campus security team member: access control, monitoring and incident response on a live enterprise site.",
     type: "work",
   },
   {

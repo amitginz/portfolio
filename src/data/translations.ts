@@ -22,7 +22,7 @@ export const translations = {
     about: {
       title: "About Me",
       bio1:
-        "Computer Science graduate of Tel-Hai University, Kiryat Shmona (B.Sc. 2026, CS Excellence Program, top 5%, GPA 85), looking for my first role as a software engineer. I build backend services, LLM-powered tools and web apps with Python, Node.js, C++ and React, and I care about testing: AgentProbe, my latest project, catches regressions in LLM agents.",
+        "Computer Science graduate of Tel-Hai University, Kiryat Shmona (B.Sc. 2026, CS Excellence Program, top 5%, GPA 84.7), looking for my first role as a software engineer. I build backend services, LLM-powered tools and web apps with Python, Node.js, C++ and React, and I care about testing: AgentProbe, my latest project, catches regressions in LLM agents.",
       bio2:
         "Beyond code, I'm a Combat Commander in IDF Reserve (Brigade 188), awarded Battalion distinction for leadership during \"Iron Swords\". I also volunteer mentoring youth with physical disabilities at Beit Galgalim.",
       name: "Name",
@@ -106,7 +106,7 @@ export const translations = {
     about: {
       title: "אודותי",
       bio1:
-        "בוגר מדעי המחשב באוניברסיטת תל-חי, קריית שמונה (תואר ראשון 2026, תוכנית מצוינות, 5% העליונים, ממוצע 85), מחפש תפקיד ראשון כמהנדס תוכנה. אני בונה שירותי Backend, כלים מבוססי LLM ואפליקציות ווב עם Python, Node.js, C++‎ ו-React, ואכפת לי מבדיקות: AgentProbe, הפרויקט האחרון שלי, מזהה נסיגות באיכות של סוכני LLM.",
+        "בוגר מדעי המחשב באוניברסיטת תל-חי, קריית שמונה (תואר ראשון 2026, תוכנית מצוינות, 5% העליונים, ממוצע 84.7), מחפש תפקיד ראשון כמהנדס תוכנה. אני בונה שירותי Backend, כלים מבוססי LLM ואפליקציות ווב עם Python, Node.js, C++‎ ו-React, ואכפת לי מבדיקות: AgentProbe, הפרויקט האחרון שלי, מזהה נסיגות באיכות של סוכני LLM.",
       bio2:
         "מעבר לקוד, אני מפקד לחימה במילואים (חטיבה 188), שזכה להצטיינות גדוד על מנהיגות במהלך \"חרבות ברזל\". אני גם מתנדב במנטורינג של נוער עם מוגבלויות פיזיות בבית גלגלים.",
       name: "שם",
