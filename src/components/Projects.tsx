@@ -64,14 +64,14 @@ export default function Projects() {
                         >
                           {t.projects.caseStudy}
                         </Link>
-                        <a
+                        {p.github && <a
                           href={p.github}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-gray-400 dark:text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors text-sm"
                         >
                           GitHub ↗
-                        </a>
+                        </a>}
                       </div>
                     </div>
 

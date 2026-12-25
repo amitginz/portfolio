@@ -6,7 +6,7 @@ export type Project = {
   detail: string;
   longDetail: string;
   tags: string[];
-  github: string;
+  github?: string; // omitted for private repos
   highlights: string[];
   stack: { label: string; items: string[] }[];
 };
@@ -35,6 +35,29 @@ export const projects: Project[] = [
       { label: "Services", items: ["FastAPI", "Redis", "SQLAlchemy / PostgreSQL"] },
       { label: "Observability", items: ["OpenTelemetry"] },
       { label: "CI/CD", items: ["GitHub Actions", "Docker"] },
+    ],
+  },
+  {
+    slug: "pagecraft",
+    title: "PageCraft: Block-Based Page Builder",
+    emoji: "🧱",
+    description:
+      "Build pages from blocks, design them and publish them at your own address (code on request).",
+    detail:
+      "A React admin app over an Express and PostgreSQL server. Public pages are rendered on the server as plain HTML, with drafts, preview links, a contact form and view statistics.",
+    longDetail:
+      "PageCraft is a single-admin page builder. Pages are made of blocks (headings, text, images, buttons, lists, quotes, videos and a contact form), edited with a live preview and published at their own address. Edits to a published page stay private until you publish them, and preview links that expire after 7 days share a saved version. Public pages are server-rendered HTML with no JavaScript. It also has per-page view counts without cookies, backup and restore, image storage on disk or in an S3-compatible bucket, and CI in GitHub Actions.",
+    tags: ["React", "TypeScript", "Express", "PostgreSQL", "Docker"],
+    highlights: [
+      "Server-rendered public pages with no JavaScript",
+      "Drafts, unpublished changes and expiring preview links",
+      "View statistics with no cookies or visitor addresses",
+      "End-to-end tests against a real PostgreSQL in GitHub Actions",
+    ],
+    stack: [
+      { label: "Front end", items: ["React", "TypeScript", "Vite"] },
+      { label: "Back end", items: ["Node.js", "Express", "PostgreSQL"] },
+      { label: "Deployment", items: ["Docker", "Fly.io", "GitHub Actions"] },
     ],
   },
   {
